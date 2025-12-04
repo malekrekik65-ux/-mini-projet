@@ -1,0 +1,214 @@
+body {
+    background: linear-gradient(#e7d1c9, #d7b4c7, #f0c9da);
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+}
+* {
+    font-family: "Georgia", serif;
+    color: #6D6576;
+    text-transform: capitalize;
+    box-sizing: border-box;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%; 
+    margin: auto;
+    padding: 20px 0;
+}
+
+nav ul {
+    display: flex;
+    gap: 15px; 
+}
+
+nav ul li {
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+nav ul li a:hover {
+    color: #a13d74;
+    text-shadow: 0 0 8px #ffe4ef;
+}
+.p1 {
+    padding-top: 90px;
+    padding-left: 20px;
+    font-size: 55px;
+    animation: slideLeft 1.3s ease forwards;
+}
+
+.p2 {
+    padding: 50px 20px;
+    font-size: 22px;
+    animation: slideBottom 1.4s ease forwards;
+}
+.img1 {
+    height: 90px;
+    padding: 20px;
+}
+
+.img2 {
+    height: 350px;
+    max-width: 90%; 
+    margin-left: 20px;
+    border-radius: 30px;
+    animation: zoomSoft 1.5s ease forwards;
+}
+img:hover {
+    transform: scale(1.05);
+    transition: 0.4s ease;
+}
+.fade-in { animation: fadeIn 1.2s ease forwards; }
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+.logo-animate {
+    animation: logoZoom 1.8s ease forwards;
+}
+
+@keyframes logoZoom {
+    from { transform: scale(0.6); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+.nav-animate {
+    animation: slideDown 1.2s ease forwards;
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+@keyframes slideLeft {
+    from { opacity: 0; transform: translateX(-40px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideBottom {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes zoomSoft {
+    from { opacity: 0; transform: scale(0.8); }
+    to   { opacity: 1; transform: scale(1); }
+}
+.rotate-soft {
+    animation: rotateSoft 2.5s ease;
+}
+
+@keyframes rotateSoft {
+    from { transform: rotate(-8deg); opacity: 0; }
+    to   { transform: rotate(0deg); opacity: 1; }
+}
+
+@media (max-width: 600px) {
+    .p1 {
+        font-size: 35px;
+        padding-top: 40px;
+    }
+
+    .p2 {
+        font-size: 18px;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 5px;
+        text-align: center;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .img2 {
+        height: auto;
+        width: 90%;
+        margin-left: 5%;
+    }
+
+    .img1 {
+        height: 70px;
+    }
+}
+.menu-center {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+}
+.menu-block {
+    background-size: cover;
+    background-position: center;
+    padding: 30px;
+    border-radius: 20px;
+    color: #fff;
+    backdrop-filter: brightness(0.7);
+    animation: fadeIn 1.2s ease forwards;
+}
+.menu-block h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+.menu-item {
+    background-color: rgba(255, 255, 255, 0.8);
+    color: #6D6576;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.3);
+}
+
+@media (max-width: 600px) {
+    .menu-center {
+        width: 95%;
+        gap: 30px;
+    }
+
+    .menu-block h2 {
+        font-size: 28px;
+    }
+
+    .menu-item {
+        font-size: 14px;
+        padding: 12px;
+    }
+}
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.3);
+}
+
+
